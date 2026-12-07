@@ -28,7 +28,7 @@ This is the record of one migration (a Spring application with a Hibernate Searc
 
 If you are choosing where your PostgreSQL database moves to, these pair well with migrate-psql:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run PostgreSQL yourself; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run PostgreSQL yourself; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[Railway](https://railway.com?referralCode=QfZlHJ)** — a managed PostgreSQL database to move to; **$20 credit** when you upgrade to a paid plan.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
