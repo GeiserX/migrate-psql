@@ -28,7 +28,7 @@ This is the record of one migration (a Spring application with a Hibernate Searc
 
 Some links below are referral links — using them supports this project at no extra cost to you.
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run PostgreSQL yourself.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan (new customers), for a Linux VPS to run PostgreSQL yourself.
 - [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan, for a managed PostgreSQL database to move to.
 
 Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
